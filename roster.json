@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "records": []
+  "records": [
+    {
+      "kind": "tester",
+      "tiktok_id_hash": "e35c9ec83d5d2172376ebfaa8a264e11d5af8a9ec6187c7649406033f1a05170",
+      "code_hash": "b25c1f271b42e68cd169f7c155e27b708795ac2a48e8cca03654b96b54631793",
+      "expires": "2099-12-31"
+    }
+  ]
 }
